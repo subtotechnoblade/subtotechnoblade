@@ -10,6 +10,8 @@ In grade 10 I lost a game of Gomoku (five in a row), so I started building an AI
 
 It runs on a small board that spots when a city block is hotter than it should be. I built the project with a course partner and wrote the network by hand in assembly. It takes about 20% fewer clock cycles than the C version at -O2.
 
+<img src="https://raw.githubusercontent.com/Brianwu-bsa/MicroprocessorFinalProject/main/docs/board.jpg" alt="The board and temperature sensor, with its LED lit green" width="350">
+
 ### [CardioVue](https://www.cardiovue.ca/)
 
 I was the ML engineer at a small medical startup, where I trained a model to detect 6 types of heart abnormality from ECGs. The code is private.
