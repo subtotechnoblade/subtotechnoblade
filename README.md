@@ -1,80 +1,16 @@
-## Hi there, I'm Brian 👋
+# Hi, I'm Brian
 
-## 📫 Let's Connect
+I'm a software engineering student in Toronto. I train neural networks, then spend way too long making them run faster.
 
-I'm always open to discussing exciting research opportunities, collaborative projects, or potential roles.
+**[AlphaZero from scratch](https://github.com/subtotechnoblade/Grok_Alpha_Zero)**
+In grade 10 I lost a game of Gomoku (five in a row), so I started building an AI for it. I didn't know how to code yet. Now it learns Gomoku and Connect 4 by playing against itself, and I'm still working on it.
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brian8204001@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/brian-wu-54b971327/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subtotechnoblade)
+**[A neural network in ARM assembly](https://github.com/Brianwu-bsa/MicroprocessorFinalProject)**
+It runs on a small board that spots when a city block is hotter than it should be. I built the project with a course partner and wrote the network by hand in assembly. It takes about 20% fewer clock cycles than the C version at -O2.
 
+**[CardioVue](https://www.cardiovue.ca/)**
+I was the ML engineer at a small medical startup, where I trained a model to detect 6 types of heart abnormality from ECGs. The code is private.
 
-## 🚀 About Me
-- I'm a third year software engineer @ Seneca Polytechnic
-- Self taught programmer and machine learning engineer for 4+ years
-- Passionate on creating AI systems, new architectures, RL (Alpha Zero, PPO).
-- Favorite library: OnnxRuntime & TensorRT
-- Quantitative Finance and Trading
+Mostly Python, TensorFlow, Numba and ONNX Runtime. I also build PCs and read too much about new GPUs.
 
-## 🛠️ Tech Stack
-
-**Languages:**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://a11ybadges.com/badge?logo=html5)
-![CSS3](https://a11ybadges.com/badge?logo=css3)
-
-**Ml/DL FrameWorks:**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![ONNXRUNTIME](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![Numba](https://img.shields.io/badge/Numba-00A3E0?style=for-the-badge&logo=numba&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-![NN](https://miro.medium.com/1*63sGPbvLLpvlD16hG1bvmA.gif)
-
-## 💓 CardioVue Machine Learning Engineer
-
-Developed a novel ML system for real-time detection of cardiac pathologies from raw ECG signals, achieving clinical-grade performance metrics.
-
-[![Visit Website](https://img.shields.io/badge/Visit_CardioVue-Website-FF6F00?style=for-the-badge&logo=heart&logoColor=white)](https://www.cardiovue.ca/)
-
-### 🚀 Key Achievements
-*   ✅ **High Accuracy:** Achieved **0.99 AUROC** in pathology detection on held-out test sets.
-*   ⚕️ **Clinical Relevance:** Attained a **0.77 AUPRC**, demonstrating robust precision and recall balanced for medical use on a highly imbalanced dataset.
-*   ⏱️ **Real-Time Capable:** Engineered the system for efficient, low-latency inference.
-
-### 🤝 Teamwork & Role
-*   **Lead ML Engineer:** Collaborated with a cross-functional team, dividing research and implementation tasks. Validated ideas through experimentation.
-
-
-## 🔬 AlphaZero Research Framework
-
-A high-performance, from-scratch implementation of DeepMind's AlphaZero algorithm, featuring significant optimizations in memory, speed, and distributed computing along with many more ideas. 
-
-[![Explore the Code](https://img.shields.io/badge/Explore_AlphaZero-Repo-3776AB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subtotechnoblade/Grok_Alpha_Zero)
-
-### 🚀 Key Features & Innovations
-*   ⚡ **High-Performance MCTS:** Optimized with implicit node trees (2x memory reduction) and Numba JIT (120x speedup).
-*   🌐 **Distributed Inference:** Multi-worker self-play with a central inference server for 3x faster data generation.
-*   🚀 **Efficient Game Generation:** ONNX Runtime & TensorRT integration for ultra-low latency inference.
-*   🎮 **Generalizable:** Applied to Tic-Tac-Toe, Connect4, and Gomoku. Achieves master level play!
-
-### 🔮 Future Work
-*   Exploring **Gumbel AlphaZero** for faster policy improvements.
-*   Investigating **MuZero**-like capabilities for environments without a perfect simulator.
-*   MCTS with virtual loss for parallelized tree search.
-
-## ⚡ Fun Facts & Other Pursuits
-When I'm not training models or optimizing code, you can find me:
-*   🔌 **Tinkering with Hardware:** Applying my background in electrical engineering to build and troubleshoot high-performance PCs.
-*   📈 **Analyzing the Markets:** Applying data-driven strategies as a retail trader. Trading the 15m ORB based on my deep statistical analysis.
-*   🖥️ **Building Rigs:** I'm a dedicated computer hardware enthusiast, always keeping up with the latest in CPU and GPU architecture.
-
-*P.S. I'm always down to talk about tech, markets, or the latest in hardware!*
-
+[LinkedIn](https://www.linkedin.com/in/brian-wu-54b971327/) · [Email](mailto:brian8204001@gmail.com)
